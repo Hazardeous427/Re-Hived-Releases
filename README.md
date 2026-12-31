@@ -1,4 +1,4 @@
-# Re-Hived
+<img width="800" height="450" alt="01-Rift" src="https://github.com/user-attachments/assets/7774b972-42b0-4034-aafe-b77e5092daf0" /># Re-Hived
 
 Re-Hived is my take on Aliens versus Predator: Extinction for PC. You can play all three campaigns solo or share command with teammates. Split a Marine squad, raise an Alien hive together or send separate hunting parties out from the same Predator Shrine.
 
@@ -171,3 +171,43 @@ In Start Campaign, press Enter, type a code and press Enter again. Codes work so
 ## Feedback
 
 Tell me what happened. The most useful details are the build you played (Alpha 1 R7), faction, mission or map, difficulty, number of human and AI commanders, and the last order you gave. If a teammate surprised you, tell me what you expected them to do.
+
+
+Few images / Vids :
+
+The UI is reworked.
+<img width="1920" height="1080" alt="download" src="https://github.com/user-attachments/assets/672ebfa7-2f0b-4fff-9411-3e306c8dbb29" />
+
+
+Coop campaign from alien : 
+<img width="1920" height="1080" alt="téléchargement" src="https://github.com/user-attachments/assets/a24a069b-2d3a-43b5-9bc8-591c62ec7062" />
+
+Predator coop campaign :
+<img width="1920" height="1080" alt="téléchargement (1)" src="https://github.com/user-attachments/assets/28e1d0ff-7834-4cab-9dd2-e6b763dd7f43" />
+
+
+The ragdoll and dismembrement : 
+
+<img width="448" height="210" alt="01-Grenade" src="https://github.com/user-attachments/assets/04e4f8a5-1b61-4e0c-871d-13dd9a30428b" />
+<img width="416" height="248" alt="02-Warrior" src="https://github.com/user-attachments/assets/85c92882-78f7-48c1-a140-2ac15306bad0" />
+
+
+
+Few skirmish maps :
+
+<img width="1920" height="1080" alt="bastion" src="https://github.com/user-attachments/assets/69d2a3b1-c25f-4f72-8bf6-079f7eec3be3" />
+<img width="1920" height="1080" alt="basalt" src="https://github.com/user-attachments/assets/42b89de6-718a-405f-84d7-e341ae1a802a" />
+<img width="1920" height="1080" alt="suture" src="https://github.com/user-attachments/assets/d5cd9a9c-7469-49d7-b9c5-25784e41a08b" />
+<img width="1920" height="1080" alt="trident" src="https://github.com/user-attachments/assets/852aea64-e941-4888-b3dd-1e56fe7d0a31" />
+<img width="1920" height="1080" alt="twin-gates" src="https://github.com/user-attachments/assets/279549fc-cb72-44fa-836a-bb5c13548982" />
+
+
+
+
+
+
+
+
+
+
+
