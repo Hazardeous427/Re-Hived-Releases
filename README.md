@@ -29,6 +29,17 @@ You can jump straight into any mission. There are no mid-mission saves yet. In a
 - Battlefield information. Team markers show who commands each unit. Silhouettes help you spot detected units behind scenery. Predators have a separate energy arc below their health ring. The minimap marks objectives and team requests.
 - More ways to learn the game. The Field Guide shows basic orders. The Bestiary covers all three factions. Hover over a unit or its upgrade arrow in the faction panel to see what it does. Available upgrades depend on the mission.
 
+## AI Works.
+Now, there's something I want to be completely transparent about :
+The entire codebase is vibe-coded using AI. I know this might not be everyone's cup of tea, and I completely understand that.
+I'm not a programmer, and without these tools, this project probably wouldn't exist :/
+
+While a few UI elements are currently AI placeholders, I'm working on the visual side myself and intend to replace those placeholders over time.
+I've already worked on some graphical improvements. Nothing groundbreaking, but it definitely makes a difference when playing on a 1440p or 4K monitor compared to the original game, lol.
+
+The game design, concepts, new features, gameplay decisions, balancing, visual work, and playtesting are things I personally handle. I'm also trying to stay as faithful to the original game as possible.
+
+
 ## Skirmish
 
 Choose Skirmish on the main menu to play against the AI. To challenge friends, use Multiplayer → Play online → Host a game → Skirmish. You can also use Play on this PC in separate windows. Everyone needs the same build.
