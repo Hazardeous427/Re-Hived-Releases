@@ -22,7 +22,7 @@ You can jump straight into any mission. There are no mid-mission saves yet. In a
 
 ## What's in it ?
 
-- Three campaigns, 21 missions. Play on Easy, Normal or Hard. Starting forces, enemy patrols and reinforcements can change with difficulty and team size.
+- Three campaigns, 21 missions. Play on Easy, Normal or Hard. Starting forces, enemy patrols and reinforcements can change with difficulty and team size. I REALLY recommend you play on ‘Hard’ mode if you’re playing in co-op mode !
 - A second version of Rival Brood. Choose Classic or Re-Hived. The expanded map has longer routes between hives, Marine patrols, wildlife that can return and a generator you can destroy to open shortcuts and disable linked sentries.
 - AI teammates with their own armies and budgets. They can scout, fight, gather resources and answer requests on the minimap. Enemy Marines can repair processors and call in troops. Alien hives can bring hosts home and grow their forces.
 - Mouse and keyboard orders. Queue commands, set control groups and stances, or switch between marching in formation and letting everyone move at their own speed.
