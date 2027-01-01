@@ -10,7 +10,7 @@ Downloads · What's changed (#whats-changed) · Skirmish (#skirmish) · Co-op (#
 
 ## Getting started
 
-You’ll need a disc image of your own European PS2 copy (SLES-51792) and about 1 GB of free space. This build only supports that edition. Installation runs offline.
+You’ll need a disc image of your own European PS2 copy (SLES-51792) or American (SLUS-20147) and about 1 GB of free space. This build only supports that edition. Installation runs offline.
 
 1. Get Re-Hived-Alpha1-Disc-Win64-R7.zip under Assets on the Releases page. Extract it to a short path such as C:\Games. Leave ReHived-PC.zip closed and keep the Codecs folder alongside ReHivedSetup.exe.
 2. Run ReHivedSetup.exe. Click Browse… and select your BIN, CUE or equivalent ISO. You can use the BIN directly. If you select the CUE, keep the BIN in the same folder. Check Disc tests the conversion without installing the game.
