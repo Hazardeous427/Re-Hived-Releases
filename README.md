@@ -181,7 +181,7 @@ In Start Campaign, press Enter, type a code and press Enter again. Codes work so
 
 ## Feedback
 
-Tell me what happened. The most useful details are the build you played (Alpha 1 R7), faction, mission or map, difficulty, number of human and AI commanders, and the last order you gave. If a teammate surprised you, tell me what you expected them to do.
+Tell me what happened. The most useful details are the build you played, faction, mission or map, difficulty, number of human and AI commanders, and the last order you gave. If a teammate surprised you, tell me what you expected them to do.
 
 
 Few images / Vids :
