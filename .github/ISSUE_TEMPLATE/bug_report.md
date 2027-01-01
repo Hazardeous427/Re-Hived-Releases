@@ -1,38 +1,40 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
-labels: ''
+about: Report a bug in Re-Hived
+title: "[BUG]"
+labels: bug
 assignees: ''
-
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+### Game version
+Which version of Re-Hived are you playing?
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+### Original game version
+PAL (Europe) or NTSC (USA) ?
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+### Game mode
+Campaign / Skirmish
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+### Session type
+Solo / AI teammates / Online multiplayer
 
-**Desktop (please complete the following information):**
- - OS: [e.g. iOS]
- - Browser [e.g. chrome, safari]
- - Version [e.g. 22]
+### Faction
+Aliens / Marines / Predators
 
-**Smartphone (please complete the following information):**
- - Device: [e.g. iPhone6]
- - OS: [e.g. iOS8.1]
- - Browser [e.g. stock browser, safari]
- - Version [e.g. 22]
+### Mission or map
+Which mission or map were you playing ?
 
-**Additional context**
-Add any other context about the problem here.
+### Difficulty
+Easy / Normal / Hard
+
+### Describe the bug
+What happened ?
+
+### Steps to reproduce
+What were you doing before the bug occurred ?
+
+### Expected behaviour
+What should have happened instead ?
+
+### Screenshots or logs
+Attach screenshots or logs if available.
